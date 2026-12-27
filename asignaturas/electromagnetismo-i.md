@@ -28,4 +28,4 @@ materia: "Electromagnetismo"
 
 ## Cambios propuestos
 
-Ninguno por ahora.
+- [Usar el Griffiths como texto principal de Electromagnetismo I y II](../propuestas/griffiths-en-electromagnetismo.md) (principal)
