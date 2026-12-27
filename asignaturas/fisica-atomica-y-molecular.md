@@ -34,4 +34,4 @@ materia: "Física Cuántica"
 
 ## Cambios propuestos
 
-Ninguno por ahora.
+- [Renovar el texto principal de Física Atómica y Molecular](../propuestas/bibliografia-fisica-atomica.md) (principal)
