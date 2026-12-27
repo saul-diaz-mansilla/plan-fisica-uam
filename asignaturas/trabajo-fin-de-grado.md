@@ -18,6 +18,10 @@ estado: igual
 - Trabajo autónomo experimental, teórico, computacional o mixto.
 - El tema se elige de la lista que ofertan cada año los departamentos de Física. Si hay más solicitudes que plazas, se asigna por nota de expediente.
 
+## Bibliografía vigente
+
+Se aportarán en cada caso en función del trabajo a realizar.
+
 ## Cambios propuestos
 
 Ninguno por ahora.

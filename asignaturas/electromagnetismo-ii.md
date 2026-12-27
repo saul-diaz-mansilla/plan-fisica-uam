@@ -23,6 +23,10 @@ estado: igual
 - Ecuaciones de Maxwell: corriente de desplazamiento, vector de Poynting, ondas planas, energía, momento y presión de radiación.
 - Generación y propagación de ondas: potenciales retardados, cargas aceleradas y dipolo oscilante.
 
+## Bibliografía vigente
+
+- R. K. Wangsness, Campos Electromagnéticos. Ed. Limusa (Méjico) 20ª Edición, 1986.
+
 ## Cambios propuestos
 
 Ninguno por ahora.

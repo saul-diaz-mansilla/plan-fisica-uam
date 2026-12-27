@@ -24,6 +24,15 @@ estado: igual
 - Dinámica nuclear: rotor rígido, vibraciones, anarmonicidad y potencial de Morse.
 - Espectroscopía molecular: espectros rotacional, de vibración-rotación y electrónico.
 
+## Bibliografía vigente
+
+- Physics of Atoms and Molecules (Second Edition). B.H. Bransden and C.J. Joachain. Pearson Education Ltd. (Essex, 2003)
+- Quantum Physics of Atoms, Molecules, Solids, Nuclei, and Particles (Second Edition). R. Eisberg and R. Resnick. John Wiley & Sons (New York, 1985)
+- A Student's Guide to Atomic Physics. M. Fox. Cambridge University Press (Cambridge, 2018)
+- The Physics of Atoms and Quanta. Introduction to Experiments and Theory (Seventh Edition). H. Haken and H.C. Wolf. Springer-Verlag (Berlin, 2005)
+- Atoms, Molecules and Optical Physics. I.V. Hertel and C.-P. Schulz. Springer-Verlag (Berlin, 2015)
+- Introducción a la Física Atómica y Molecular. Fernando Jesús López & David Bravo. Amazon (Febrero 2022)
+
 ## Cambios propuestos
 
 Ninguno por ahora.

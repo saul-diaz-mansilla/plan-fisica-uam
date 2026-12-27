@@ -6,7 +6,7 @@ Propuesta abierta para mejorar el plan de estudios del Grado en Física de la Un
 
 ## Por dónde empezar
 
-- [Plan vigente](plan-vigente.md): el plan de 2025, con el temario resumido de cada asignatura.
+- [Plan vigente](plan-vigente.md): el plan de 2025, con el temario resumido y la bibliografía de cada asignatura.
 - [Plan propuesto](plan-propuesto.md): cómo quedaría con los cambios incorporados.
 - [Comparativa](comparativa.md): solo las diferencias y el balance de créditos.
 - [Cambios](cambios/README.md): la justificación de cada cambio.

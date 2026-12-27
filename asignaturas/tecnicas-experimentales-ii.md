@@ -22,6 +22,16 @@ estado: igual
 - Seminarios de análisis y modelización de experimentos, informes científicos y presentaciones.
 - Proyecto experimental propio con presentación oral.
 
+## Bibliografía vigente
+
+- Tipler P.A. y Mosca G., Física (para la ciencia y la tecnología), Vols. 1 y 2, Ed. Reverté (2005).
+- Alonso M. y Finn E. J., Física, Volúmenes I y II, Ed. Addison-Wesley Iberoamericana (1986).(Pearson Addison–Wesley 1995)
+- Young H.D, Freedman. R. A, Sears Zemansky Física Universitaria Vols I y II Pearson Education (2009).
+- R. P. Feynman Física Vols I, II Addison-Wesley Iberoamericana (1998)
+- S. Gil, E. Rodriguez. Física Re-creativa . Proyectos experimentales de física usando nuevas tecnologías Pearson Education (2002)
+- M. Hidalgo, J. Medina. Laboratorio de Física Pearson Educación (2008)
+- G. L. Squires, Practical Physics Cambridge University Press (2008)
+
 ## Cambios propuestos
 
 Ninguno por ahora.

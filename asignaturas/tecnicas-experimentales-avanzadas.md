@@ -21,6 +21,10 @@ estado: igual
 - Materiales para energías renovables y optoelectrónica.
 - Microprocesadores y circuitos de control para biomedicina, industria, energía y telecomunicaciones.
 
+## Bibliografía vigente
+
+La guía docente no indica bibliografía.
+
 ## Cambios propuestos
 
 Ninguno por ahora.

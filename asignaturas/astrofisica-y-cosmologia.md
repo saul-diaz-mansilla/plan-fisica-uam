@@ -20,6 +20,10 @@ estado: igual
 - Astrofísica galáctica y extragaláctica: Vía Láctea, curva de rotación, medio interestelar, tipos de galaxias, poblaciones y distancias.
 - Introducción a la cosmología: expansión, historia térmica, nucleosíntesis primordial y radiación de fondo.
 
+## Bibliografía vigente
+
+- M. L. Kutner. Astronomy: A Physical Perspective. Cambridge University Press, 2003. Disponible en formato electrónico.
+
 ## Cambios propuestos
 
 Ninguno por ahora.

@@ -23,6 +23,15 @@ estado: igual
 - Guías ópticas, fotónica integrada y fibras.
 - Fotónica moderna.
 
+## Bibliografía vigente
+
+- Fundamentals of Photonics, B.E.A. Saleh y M.C. Teich. J. Wiley & Sons
+- Optical Electronics, A. Yariv. HRW Ed.
+- Optical Electronics, A.K. Ghatak y K. Thyagarajan. Cambridge
+- Óptica Electromagnética: Materiales y Aplicaciones, Cabrera, Agulló y López. UAM-Addison-Wesley.
+- Integrated Photonics: Fundamentals, G. Lifante. John Wiley & Sons.
+- Lasers and Electro-Optics, C.C. Davis. Cambridge Univ. Press
+
 ## Cambios propuestos
 
 Ninguno por ahora.

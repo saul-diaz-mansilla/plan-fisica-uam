@@ -26,6 +26,19 @@ cambio: cambios/intercambiar-quimica-y-ffii.md
 - Ondas electromagnéticas: ecuaciones de Maxwell, energía, cantidad de movimiento y espectro.
 - Elementos de óptica: propiedades de la luz, imágenes, interferencia y difracción.
 
+## Bibliografía vigente
+
+**Textos recomendados**
+
+- M.Alonso y E.J. Finn, “Física”, Vol. II. Addison-Wesley, 1995
+- P.A. Tipler, “Física. Volumen 2”. Reverté, 2005. 5ª Edición
+
+**Textos complementarios**
+
+- W.E. Gettys, F.J. Keller y M.J. Skove, “Física”. MacGraw Hill
+- F.W. Sears, M.W. Zemansky, H.D. Young y R.A. Freedman, “Física”. Addison-Wesley, 1998
+- D. Hallyday y R. Resnick. “Fundamentos de Física”. CECSA, 1991
+
 ## Cambios propuestos
 
 - Pasa del primer al segundo semestre: [ficha](../cambios/intercambiar-quimica-y-ffii.md).

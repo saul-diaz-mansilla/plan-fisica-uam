@@ -23,6 +23,15 @@ estado: igual
 - Prácticas de electricidad y magnetismo: ley de Ohm, condensadores, constantes dieléctricas, campo de un hilo, inducción y campo terrestre.
 - Prácticas de óptica: índice de refracción y formación de imágenes con lentes.
 
+## Bibliografía vigente
+
+- Tipler P.A. y Mosca G., Física (para la ciencia y la tecnología), Vols. 1 y 2, Ed. Reverté (2005).
+- Alonso M. y Finn E. J., Física, Volúmenes I y II, Ed. Addison-Wesley Iberoamericana (1986).
+- Alonso M. y Finn E. J., Física, Ed. Addison-Wesley Iberoamericana (1995).
+- F. W. Sears, M. W. Zemansky, H. D. Young y R. A. Freedman, “Física Universitaria”, Ed. Pearson Educación (1999).
+- Taylor J. R., Introducción al análisis de errores, Ed. Reverté (2014).
+- Grabe M., Measurements uncertainties in science and technology, Springer-Verlag (2005).
+
 ## Cambios propuestos
 
 Ninguno por ahora.

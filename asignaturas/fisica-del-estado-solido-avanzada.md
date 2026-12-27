@@ -20,6 +20,17 @@ estado: igual
 - Orden magnético: interacción de canje, ferromagnetismo, antiferromagnetismo, altermagnetismo, dominios e histéresis.
 - Superconductividad: fenomenología, efecto Meissner, tipos I y II, London, Ginzburg-Landau, BCS y alta temperatura.
 
+## Bibliografía vigente
+
+- Solid state physics, Aschroft and Mermin (Ed. Holt, Rinehart and Winston).
+- Condensed matter physics, Marder (Ed. Wiley).
+- Introduction to superconductivity, Tinkham (Ed. MacGraw-Hill).
+- Introducción a la Física del Estado Sólido, Kittel (Ed. Reverté).
+- Solid-State Physics: An Introduction to Principles of Materials Science, H. Ibach and H. Lüth, 4th edition. Springer, Berlin (2009).
+- Solid State Physics, G. Grosso and G. G. Parravicini, Academic, San Diego (2000)
+- Introductory Solid State Physics, H. P. Myers, 2nd edition, Taylor & Francis, New York (1997)
+- Magnetism in Condensed Matter, S. Blundell, Oxford, Oxford (2001).
+
 ## Cambios propuestos
 
 Ninguno por ahora.

@@ -23,6 +23,12 @@ estado: igual
 - Electrodinámica cuántica: reglas de Feynman, cálculo de secciones eficaces y pruebas experimentales.
 - Interacciones fuertes, débiles y electrodébiles: color, gluones, bosones W y Z, mezcla de sabores y violación de CP.
 
+## Bibliografía vigente
+
+- F. Halzen, A. D. Martin. Quarks and Leptons: An Introductory Course in Modern Particle Physics. John Wiley and Sons.
+- Fayyazuddin, Riazuddin. A Modern Introduction to Particle Physics. World Scientific.
+- D. H. Perkins. Introduction to High Energy Physics. Addison-Wesley.
+
 ## Cambios propuestos
 
 Ninguno por ahora.
