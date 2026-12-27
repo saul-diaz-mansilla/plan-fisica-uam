@@ -8,6 +8,7 @@ Para votar, abre la votación y reacciona al primer mensaje con 👍 o 👎. Tam
 
 | Propuesta | Estado | Asignaturas | Votación |
 | --- | --- | --- | --- |
+| [Renovar el texto principal de Física Atómica y Molecular](bibliografia-fisica-atomica.md) | principal | [Física Atómica y Molecular](../asignaturas/fisica-atomica-y-molecular.md) | [Votar](https://github.com/saul-diaz-mansilla/plan-fisica-uam/issues/8) |
 | [Usar el Griffiths como texto principal de Electromagnetismo I y II](griffiths-en-electromagnetismo.md) | principal | [Electromagnetismo I](../asignaturas/electromagnetismo-i.md), [Electromagnetismo II](../asignaturas/electromagnetismo-ii.md) | [Votar](https://github.com/saul-diaz-mansilla/plan-fisica-uam/issues/6) |
 | [Intercambiar de semestre Química y Fundamentos de Física II](intercambiar-quimica-y-ffii.md) | principal | [Fundamentos de Física II](../asignaturas/fundamentos-de-fisica-ii.md), [Fundamentos de Química](../asignaturas/fundamentos-de-quimica.md) | [Votar](https://github.com/saul-diaz-mansilla/plan-fisica-uam/issues/3) |
 
