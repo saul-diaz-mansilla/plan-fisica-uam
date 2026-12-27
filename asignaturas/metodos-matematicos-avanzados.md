@@ -6,7 +6,6 @@ caracter: OP
 cursos: [3, 4]
 semestre: 2
 materia: "Métodos Matemáticos de la Física"
-estado: igual
 ---
 
 # Métodos Matemáticos Avanzados

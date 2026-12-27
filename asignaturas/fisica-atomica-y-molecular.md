@@ -6,7 +6,6 @@ caracter: OB
 cursos: [4]
 semestre: 1
 materia: "Física Cuántica"
-estado: igual
 ---
 
 # Física Atómica y Molecular

@@ -6,7 +6,6 @@ caracter: OP
 cursos: [2, 3, 4]
 semestre: 2
 materia: "Modelización de Sistemas Complejos"
-estado: igual
 ---
 
 # Modelización de Sistemas Complejos

@@ -6,7 +6,6 @@ caracter: OB
 cursos: [3]
 semestre: 1
 materia: "Electromagnetismo"
-estado: igual
 ---
 
 # Electrodinámica Clásica

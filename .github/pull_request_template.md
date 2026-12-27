@@ -2,5 +2,5 @@
 
 ## Comprobaciones
 
-- [ ] Hay una ficha en `cambios/`, si es una propuesta
+- [ ] Hay una ficha en `propuestas/`, si es una propuesta
 - [ ] He ejecutado `python3 scripts/generar.py`

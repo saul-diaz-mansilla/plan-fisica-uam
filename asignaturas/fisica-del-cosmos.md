@@ -6,7 +6,6 @@ caracter: OP
 cursos: [4]
 semestre: 2
 materia: "Astrofísica y Cosmología"
-estado: igual
 ---
 
 # Física del Cosmos

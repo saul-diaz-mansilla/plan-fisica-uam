@@ -6,7 +6,6 @@ caracter: OP
 cursos: [4]
 semestre: 2
 materia: "Termodinámica y Física Estadística"
-estado: igual
 ---
 
 # Mecánica Estadística

@@ -6,7 +6,6 @@ caracter: OP
 cursos: [3, 4]
 semestre: 2
 materia: "Computación Avanzada"
-estado: igual
 ---
 
 # Inteligencia Artificial en Física

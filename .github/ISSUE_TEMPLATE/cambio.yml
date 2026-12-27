@@ -1,7 +1,11 @@
-name: Proponer un cambio
+name: Hacer una propuesta
 description: Sugiere una mejora del plan de estudios
-title: "[Cambio] "
+title: "[Propuesta] "
+labels: [propuesta]
 body:
+  - type: markdown
+    attributes:
+      value: Los demás podrán votarla reaccionando con 👍 o 👎 a este mensaje.
   - type: input
     id: asignaturas
     attributes:

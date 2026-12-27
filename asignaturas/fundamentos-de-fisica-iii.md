@@ -6,7 +6,6 @@ caracter: FB
 cursos: [1]
 semestre: 2
 materia: "Física"
-estado: igual
 ---
 
 # Fundamentos de Física III

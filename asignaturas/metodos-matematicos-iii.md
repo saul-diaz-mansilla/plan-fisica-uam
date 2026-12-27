@@ -6,7 +6,6 @@ caracter: OB
 cursos: [3]
 semestre: anual
 materia: "Métodos Matemáticos de la Física"
-estado: igual
 ---
 
 # Métodos Matemáticos III

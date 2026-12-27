@@ -6,7 +6,6 @@ caracter: OB
 cursos: [3]
 semestre: anual
 materia: "Experimentación Física Básica"
-estado: igual
 ---
 
 # Técnicas Experimentales III

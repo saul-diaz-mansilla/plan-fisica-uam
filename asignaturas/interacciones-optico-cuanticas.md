@@ -6,7 +6,6 @@ caracter: OP
 cursos: [4]
 semestre: 2
 materia: "Física Cuántica"
-estado: igual
 ---
 
 # Interacciones Óptico-Cuánticas

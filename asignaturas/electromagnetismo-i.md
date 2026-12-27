@@ -6,7 +6,6 @@ caracter: OB
 cursos: [2]
 semestre: 1
 materia: "Electromagnetismo"
-estado: igual
 ---
 
 # Electromagnetismo I

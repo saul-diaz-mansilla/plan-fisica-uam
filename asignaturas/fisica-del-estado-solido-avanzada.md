@@ -6,7 +6,6 @@ caracter: OP
 cursos: [4]
 semestre: 2
 materia: "Física del Estado Sólido y Electrónica Física"
-estado: igual
 ---
 
 # Física del Estado Sólido Avanzada

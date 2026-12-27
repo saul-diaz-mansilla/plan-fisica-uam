@@ -1,6 +1,30 @@
+---
+titulo: "Intercambiar de semestre Química y Fundamentos de Física II"
+estado: en debate
+votacion: 3
+cambios:
+  fundamentos-de-fisica-ii: {semestre: 2}
+  fundamentos-de-quimica: {semestre: 1}
+---
+
 # Intercambiar de semestre Química y Fundamentos de Física II
 
-**Estado:** incorporado
+Fundamentos de Física II (FFII) pasa al segundo semestre de primero, para que coincida con Análisis II, y Fundamentos de Química ocupa su lugar en el primero.
+
+<!-- generado:inicio -->
+
+**Estado:** en debate · [Votar](https://github.com/saul-diaz-mansilla/plan-fisica-uam/issues/3)
+
+## Efecto sobre el plan vigente
+
+| Asignatura | Vigente | Propuesto |
+| --- | --- | --- |
+| [Fundamentos de Física II](../asignaturas/fundamentos-de-fisica-ii.md) | 6 ECTS, FB, 1.º, sem. 1 | 6 ECTS, FB, 1.º, sem. 2 |
+| [Fundamentos de Química](../asignaturas/fundamentos-de-quimica.md) | 6 ECTS, FB, 1.º, sem. 2 | 6 ECTS, FB, 1.º, sem. 1 |
+
+Los créditos por curso, semestre y carácter no cambian.
+
+<!-- generado:fin -->
 
 ## Problema
 
@@ -8,12 +32,7 @@
 
 ## Propuesta
 
-| Asignatura | Vigente | Propuesto |
-| --- | --- | --- |
-| Fundamentos de Física II | Semestre 1 | Semestre 2 |
-| [Fundamentos de Química](../asignaturas/fundamentos-de-quimica.md) | Semestre 2 | Semestre 1 |
-
-No cambian los créditos, el carácter ni el temario.
+Intercambiar de semestre FFII y [Fundamentos de Química](../asignaturas/fundamentos-de-quimica.md). No cambian los créditos, el carácter ni el temario.
 
 Ventajas:
 
@@ -38,7 +57,3 @@ Ventajas:
 - **FFIII pierde a FFII como base previa.** Es la objeción principal. FFIII empieza por la relatividad, que se apoya sobre todo en mecánica, pero la física cuántica y atómica usa conceptos de electromagnetismo. Habría que coordinar el orden de los temas de ambas.
 - **Análisis II ve los teoremas integrales en su último bloque**, mientras que FFII usa la ley de Gauss en el primer tema. El desfase se reduce, pero no desaparece sin coordinación.
 - **El primer semestre queda con menos física.** Se mantiene FFI, además de la parte de Técnicas Experimentales I.
-
-## Impacto en créditos
-
-Ninguno. Cada semestre conserva el mismo número de créditos, porque ambas asignaturas son de 6 ECTS y de formación básica.

@@ -6,7 +6,6 @@ caracter: OP
 cursos: [3, 4]
 semestre: 2
 materia: "Mecánica Clásica"
-estado: igual
 ---
 
 # Dinámica Hamiltoniana Avanzada

@@ -6,7 +6,6 @@ caracter: OB
 cursos: [4]
 semestre: 1
 materia: "Física del Estado Sólido y Electrónica Física"
-estado: igual
 ---
 
 # Física del Estado Sólido

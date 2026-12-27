@@ -6,7 +6,6 @@ caracter: OB
 cursos: [2]
 semestre: 1
 materia: "Métodos Matemáticos de la Física"
-estado: igual
 ---
 
 # Métodos Matemáticos I

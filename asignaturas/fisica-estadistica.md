@@ -6,7 +6,6 @@ caracter: OB
 cursos: [3]
 semestre: 2
 materia: "Termodinámica y Física Estadística"
-estado: igual
 ---
 
 # Física Estadística

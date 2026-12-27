@@ -2,43 +2,46 @@
 
 ## Sin usar git
 
-Abre una *issue* y elige una plantilla: proponer un cambio o corregir un error.
+- **Votar:** abre la votación desde la [lista de propuestas](propuestas/README.md) y reacciona al primer mensaje con 👍 o 👎.
+- **Proponer o corregir:** abre una *issue* y elige una plantilla. Las propuestas se pueden votar desde ese momento.
 
 ## Editando los archivos
 
-1. Copia [la plantilla](cambios/_plantilla.md) en `cambios/` con un nombre descriptivo y rellénala.
-2. Actualiza la cabecera de las asignaturas afectadas (ver abajo) y su apartado «Cambios propuestos».
-3. Si cambian los créditos optativos de algún curso, edita `planes.yml`.
-4. Ejecuta `python3 scripts/generar.py` (necesita PyYAML) para regenerar las tablas.
-5. Abre una *pull request* con un solo cambio.
+1. Abre una *issue* con la plantilla de propuesta: servirá para votar.
+2. Copia [la plantilla](propuestas/_plantilla.md) en `propuestas/` con un nombre descriptivo y rellénala. Pon en `votacion` el número de la *issue*.
+3. Ejecuta `python3 scripts/generar.py` (necesita PyYAML) para actualizar las tablas.
+4. Abre una *pull request* con una sola propuesta.
 
-No edites a mano lo que hay entre las marcas `generado:inicio` y `generado:fin`.
+Las notas de `asignaturas/` describen el plan vigente y no se tocan al hacer una propuesta. Tampoco se edita a mano lo que hay entre las marcas `generado:inicio` y `generado:fin`, ni el apartado «Cambios propuestos» de las asignaturas.
 
-### Cabecera de una asignatura
-
-Los campos sin prefijo describen el plan vigente y no se tocan al proponer un cambio. `estado` puede ser:
-
-| Estado | Qué añadir |
-| --- | --- |
-| `igual` | Nada |
-| `modificada` | `cambio` y los `propuesta_*` que cambien |
-| `eliminada` | `cambio` |
-| `nueva` | `cambio`; los campos sin prefijo describen la asignatura propuesta |
-
-Ejemplo de una asignatura que pasa a 9 créditos:
+### Cabecera de una propuesta
 
 ```yaml
-creditos: 6
-estado: modificada
-propuesta_creditos: 9
-cambio: cambios/nombre-de-la-ficha.md
+titulo: "Título de la propuesta"
+estado: en debate
+votacion: 12
+cambios:
+  electromagnetismo-i: {contenido: [bibliografia]}
+  optica: {creditos: 9, semestre: 2, contenido: [temario]}
+  fisica-de-fluidos: {eliminada: true}
+  asignatura-nueva: {nueva: true}
+optatividad:
+  - {curso: 3, semestre: 2, creditos: -6}
 ```
 
-Los campos posibles son `propuesta_creditos`, `propuesta_caracter`, `propuesta_cursos` y `propuesta_semestre`. Si solo cambia el temario, basta con `estado` y `cambio`.
+- Cada clave de `cambios` es el nombre del archivo de la asignatura, sin `.md`.
+- Se pueden cambiar `creditos`, `caracter`, `cursos` y `semestre`. En `contenido` se indica si cambia el `temario` o la `bibliografia`; el detalle va en el texto de la ficha.
+- Una asignatura nueva necesita además su nota en `asignaturas/`, con `vigente: false` en la cabecera.
+- `optatividad` suma o resta créditos optativos en un curso y semestre. Es opcional.
+- Los estados posibles están explicados en la [lista de propuestas](propuestas/README.md).
+
+### PDF para el decanato
+
+`python3 scripts/exportar.py nombre-de-la-propuesta` genera un PDF en `pdf/` (necesita los paquetes `markdown` y `weasyprint`). GitHub también los genera en cada cambio: se descargan desde la pestaña *Actions*.
 
 ## Criterios
 
 - Argumenta con motivos académicos y respeta a quien imparte o cursa cada asignatura.
-- Cada curso debe sumar 60 ECTS y el grado, 240. El script avisa si no cuadra.
+- Cada propuesta debe cuadrar por sí sola: 60 ECTS por curso, 30 por semestre y al menos 60 de formación básica. El script avisa si no cuadra.
 - Incluye las objeciones que conozcas: hacen más sólida la propuesta.
 - Usa enlaces Markdown relativos, no `[[wikilinks]]`, para que funcionen en GitHub y en Obsidian.

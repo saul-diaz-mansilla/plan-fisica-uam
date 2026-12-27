@@ -6,7 +6,6 @@ caracter: OP
 cursos: [4]
 semestre: 2
 materia: "Física Nuclear y de Partículas Elementales"
-estado: igual
 ---
 
 # Física de Altas Energías
