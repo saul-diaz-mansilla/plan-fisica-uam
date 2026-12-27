@@ -26,7 +26,11 @@ Los créditos por curso, semestre y carácter no cambian.
 
 ## Problema
 
-La guía de [Física Atómica y Molecular](../asignaturas/fisica-atomica-y-molecular.md) cita seis libros sin indicar cuál es el principal. Falta un texto de referencia claro que cubra tanto la parte atómica como la molecular.
+La guía de [Física Atómica y Molecular](../asignaturas/fisica-atomica-y-molecular.md) cita seis libros sin indicar cuál es el principal. En la práctica, el curso se apoya en el único en español, *Introducción a la Física Atómica y Molecular*, que se queda corto como texto de referencia:
+
+- Trata muchos temas de forma superficial y con pocas explicaciones, lo que dificulta el estudio autónomo.
+- Contiene numerosas erratas. <!-- Pendiente: añadir ejemplos con página y edición. -->
+- El propio libro indica que procede de material preparado para unas oposiciones, un propósito distinto al de un manual para aprender la asignatura por primera vez. <!-- Pendiente: citar la página. -->
 
 ## Propuesta
 
@@ -65,6 +69,7 @@ Ninguna por ahora.
 
 ## Objeciones y respuestas
 
-- **Está en inglés.** También lo están cinco de los seis libros que cita la guía.
+- **Está en inglés.** También lo están cinco de los seis libros que cita la guía. El texto en español seguiría disponible como consulta.
+- **El texto actual está adaptado al curso.** Se puede conservar esa ventaja con una guía de lectura que relacione cada tema con las secciones del libro nuevo.
 - **Puede tratar algunos temas con menos formalismo.** Para métodos como Hartree-Fock o Thomas-Fermi se mantienen los textos de consulta.
 - **Disponibilidad.** Habría que comprobar si la biblioteca lo tiene en papel o en formato electrónico.
