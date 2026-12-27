@@ -1,32 +1,59 @@
 name: Hacer una propuesta
 description: Sugiere una mejora del plan de estudios
 title: "[Propuesta] "
-labels: [propuesta]
+labels: [por revisar]
 body:
   - type: markdown
     attributes:
-      value: Los demás podrán votarla reaccionando con 👍 o 👎 a este mensaje.
+      value: |
+        Escribe con tus palabras; no hace falta ningún formato especial. Antes de abrirla a votación, revisaremos que se entienda y que no esté repetida.
+
+        Completa el título de arriba con un resumen corto, por ejemplo «Actualizar la bibliografía de Óptica».
+  - type: dropdown
+    id: tipo
+    attributes:
+      label: ¿Qué cambiarías?
+      description: Puedes marcar varias opciones.
+      multiple: true
+      options:
+        - Bibliografía
+        - Temario
+        - Curso o semestre
+        - Créditos
+        - Obligatoria u optativa
+        - Asignatura nueva
+        - Eliminar una asignatura
+        - Otra cosa
+    validations:
+      required: true
   - type: input
     id: asignaturas
     attributes:
-      label: Asignaturas afectadas
+      label: ¿A qué asignaturas afecta?
+      placeholder: Electromagnetismo I y II
     validations:
       required: true
   - type: textarea
     id: problema
     attributes:
-      label: Problema
-      description: ¿Qué falla en el plan actual?
+      label: ¿Qué problema hay ahora?
     validations:
       required: true
   - type: textarea
     id: propuesta
     attributes:
-      label: Propuesta
-      description: ¿Qué cambiarías?
+      label: ¿Qué propones?
     validations:
       required: true
   - type: textarea
     id: objeciones
     attributes:
-      label: Alternativas y posibles objeciones
+      label: ¿Qué pegas o alternativas le ves?
+      description: Opcional.
+  - type: checkboxes
+    id: repetida
+    attributes:
+      label: Antes de enviar
+      options:
+        - label: He mirado que no haya ya una propuesta igual.
+          required: true

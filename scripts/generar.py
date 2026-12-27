@@ -17,7 +17,7 @@ RAIZ = Path(__file__).resolve().parent.parent
 CAMPOS = ("creditos", "caracter", "cursos", "semestre")
 CARACTERES = {"FB": "Formación básica", "OB": "Obligatorias", "OP": "Optativas", "TFG": "Trabajo Fin de Grado"}
 # Las propuestas activas se aplican todas juntas en el plan propuesto.
-ACTIVAS = ("en debate", "presentada", "aceptada")
+ACTIVAS = ("principal", "presentada", "aceptada")
 ESTADOS = (*ACTIVAS, "alternativa", "descartada")
 CONTENIDOS = {"temario": "temario", "bibliografia": "bibliografía"}
 SEMESTRES = ("anual", 1, 2)
@@ -261,9 +261,19 @@ def votar(p):
     return f"[Votar]({REPO}/issues/{p['votacion']})" if p.get("votacion") else "—"
 
 
-def seccion_ficha(p, vigente, aislada):
+def relacionadas(clave, propuestas):
+    """Otras propuestas no descartadas que afectan a las mismas asignaturas."""
+    return [p for k, p in propuestas.items() if k != clave and p["estado"] != "descartada"
+            and set(p["cambios"]) & set(propuestas[clave]["cambios"])]
+
+
+def seccion_ficha(p, otras, vigente, aislada):
     vig, prop = vigente[0], aislada[0]
-    partes = [f"**Estado:** {p['estado']} · {votar(p)}", "## Efecto sobre el plan vigente"]
+    partes = [f"**Estado:** {p['estado']} · {votar(p)}"]
+    if otras:
+        partes.append("**Comparte asignaturas con:** "
+                      + ", ".join(f"{enlace(o, '../')} ({o['estado']})" for o in otras))
+    partes.append("## Efecto sobre el plan vigente")
     if p["cambios"]:
         partes.append(tabla(["Asignatura", "Vigente", "Propuesto"],
                             filas_cambios(p["cambios"], [p], vig, prop, "../")))
@@ -343,7 +353,8 @@ def main():
         for k, (asignaturas, opt) in aisladas.items():
             if propuestas[k]["estado"] != "descartada":
                 avisos.extend(f"{k}, por sí sola: {x}" for x in problemas(asignaturas.values(), opt))
-            actualizar(f"propuestas/{k}.md", seccion_ficha(propuestas[k], vigente, (asignaturas, opt)), comprobar)
+            ficha = seccion_ficha(propuestas[k], relacionadas(k, propuestas), vigente, (asignaturas, opt))
+            actualizar(f"propuestas/{k}.md", ficha, comprobar)
         actualizar("plan-vigente.md", seccion_plan(*plan_v), comprobar)
         actualizar("plan-propuesto.md", seccion_plan(*plan_p), comprobar)
         actualizar("comparativa.md", seccion_comparativa(list(activas.values()), vigente, propuesto), comprobar)

@@ -38,4 +38,4 @@ materia: "Física"
 
 ## Cambios propuestos
 
-- [Intercambiar de semestre Química y Fundamentos de Física II](../propuestas/intercambiar-quimica-y-ffii.md) (en debate)
+- [Intercambiar de semestre Química y Fundamentos de Física II](../propuestas/intercambiar-quimica-y-ffii.md) (principal)

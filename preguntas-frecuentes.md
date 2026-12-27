@@ -24,6 +24,10 @@ No. Cada propuesta es independiente y se puede llevar al decanato por separado. 
 
 Cada propuesta enlaza a su votación en GitHub: reacciona al primer mensaje con 👍 o 👎. Hace falta una cuenta de GitHub.
 
+## ¿Qué pasa cuando envío una propuesta?
+
+Se revisa que se entienda y que no esté repetida, y se abre a votación. Si sale adelante, se redacta su ficha y puede pasar a formar parte del plan propuesto.
+
 ## ¿Qué valor tienen los votos?
 
 Son orientativos. GitHub no permite comprobar quién estudia o trabaja en la facultad.

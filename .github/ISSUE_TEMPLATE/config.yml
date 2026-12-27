@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Votar propuestas
+    url: https://github.com/saul-diaz-mansilla/plan-fisica-uam/issues?q=is%3Aissue+label%3Apropuesta+sort%3Areactions-%2B1-desc
+    about: Consulta las propuestas abiertas a votación y comprueba que la tuya no esté ya.

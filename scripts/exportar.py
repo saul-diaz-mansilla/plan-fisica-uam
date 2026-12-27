@@ -31,7 +31,7 @@ def exportar(ruta):
     texto = ruta.read_text(encoding="utf-8")
     texto = re.sub(r"\A---\n.*?\n---\n", "", texto, flags=re.S)
     texto = re.sub(r"<!--.*?-->", "", texto, flags=re.S)
-    texto = re.sub(r"^\*\*Estado:\*\*.*\n", "", texto, flags=re.M)
+    texto = re.sub(r"^\*\*(Estado|Comparte asignaturas con):\*\*.*\n", "", texto, flags=re.M)
     # Los enlaces entre notas no sirven en papel: se deja solo el texto.
     texto = re.sub(r"\[([^\]]+)\]\((?!https?:)[^)]*\)", r"\1", texto)
     cuerpo = markdown.markdown(texto, extensions=["tables", "sane_lists"])
