@@ -1,6 +1,6 @@
 ---
 titulo: "Título de la propuesta"
-estado: en debate
+estado: principal
 votacion:
 cambios:
   nombre-del-archivo-de-la-asignatura: {semestre: 2}
@@ -24,6 +24,10 @@ Qué cambia exactamente. Si cambia el temario o la bibliografía, indica qué en
 ## Asignaturas afectadas
 
 Incluye las que dependen de los contenidos que se mueven o desaparecen.
+
+## Relación con otras propuestas
+
+Si necesita otra propuesta, la contradice o cambia contenidos que otra usa. Si no, «Ninguna».
 
 ## Alternativas
 

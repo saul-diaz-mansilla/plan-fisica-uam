@@ -1,6 +1,6 @@
 ---
 titulo: "Intercambiar de semestre Química y Fundamentos de Física II"
-estado: en debate
+estado: principal
 votacion: 3
 cambios:
   fundamentos-de-fisica-ii: {semestre: 2}
@@ -13,7 +13,7 @@ Fundamentos de Física II (FFII) pasa al segundo semestre de primero, para que c
 
 <!-- generado:inicio -->
 
-**Estado:** en debate · [Votar](https://github.com/saul-diaz-mansilla/plan-fisica-uam/issues/3)
+**Estado:** principal · [Votar](https://github.com/saul-diaz-mansilla/plan-fisica-uam/issues/3)
 
 ## Efecto sobre el plan vigente
 
@@ -46,6 +46,10 @@ Ventajas:
 - **[Fundamentos de Física III](../asignaturas/fundamentos-de-fisica-iii.md) (FFIII):** su guía recomienda conocer FFI y FFII, pero pasaría a cursarse a la vez que FFII.
 - **[Técnicas Experimentales I](../asignaturas/tecnicas-experimentales-i.md):** es anual e incluye prácticas de electricidad, magnetismo y óptica, que convendría dejar para el segundo semestre.
 - **[Computación I](../asignaturas/computacion-i.md):** es anual y usa potenciales de cargas y circuitos como ejemplos.
+
+## Relación con otras propuestas
+
+Ninguna por ahora.
 
 ## Alternativas
 

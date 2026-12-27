@@ -3,7 +3,7 @@
 ## Sin usar git
 
 - **Votar:** abre la votación desde la [lista de propuestas](propuestas/README.md) y reacciona al primer mensaje con 👍 o 👎.
-- **Proponer o corregir:** abre una *issue* y elige una plantilla. Las propuestas se pueden votar desde ese momento.
+- **Proponer o corregir:** pulsa [*New issue*](https://github.com/saul-diaz-mansilla/plan-fisica-uam/issues/new/choose), elige una opción y rellena el formulario. Las propuestas se abren a votación después de una revisión rápida.
 
 ## Editando los archivos
 
@@ -18,7 +18,7 @@ Las notas de `asignaturas/` describen el plan vigente y no se tocan al hacer una
 
 ```yaml
 titulo: "Título de la propuesta"
-estado: en debate
+estado: principal
 votacion: 12
 cambios:
   electromagnetismo-i: {contenido: [bibliografia]}
@@ -34,6 +34,14 @@ optatividad:
 - Una asignatura nueva necesita además su nota en `asignaturas/`, con `vigente: false` en la cabecera.
 - `optatividad` suma o resta créditos optativos en un curso y semestre. Es opcional.
 - Los estados posibles están explicados en la [lista de propuestas](propuestas/README.md).
+
+### Revisar propuestas nuevas
+
+Para quienes gestionan el repositorio:
+
+1. Las propuestas llegan con la etiqueta `por revisar`. Comprueba que se entiendan, que no estén repetidas y que el tono sea adecuado.
+2. Si falta algo, pídelo en un comentario. Si está bien, cambia la etiqueta por `propuesta`: aparecerá en la lista de votación como candidata.
+3. Si se decide incorporarla, se escribe su ficha y se fusiona como `principal` o `alternativa`.
 
 ### PDF para el decanato
 
