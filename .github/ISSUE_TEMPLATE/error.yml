@@ -1,0 +1,17 @@
+name: Corregir un error
+description: Avisa de un dato incorrecto o desactualizado
+title: "[Error] "
+body:
+  - type: input
+    id: pagina
+    attributes:
+      label: Página o asignatura
+    validations:
+      required: true
+  - type: textarea
+    id: error
+    attributes:
+      label: ¿Qué está mal y cuál es el dato correcto?
+      description: Si puedes, enlaza la fuente.
+    validations:
+      required: true

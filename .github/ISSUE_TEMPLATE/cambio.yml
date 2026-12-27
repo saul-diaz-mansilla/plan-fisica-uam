@@ -1,0 +1,28 @@
+name: Proponer un cambio
+description: Sugiere una mejora del plan de estudios
+title: "[Cambio] "
+body:
+  - type: input
+    id: asignaturas
+    attributes:
+      label: Asignaturas afectadas
+    validations:
+      required: true
+  - type: textarea
+    id: problema
+    attributes:
+      label: Problema
+      description: ¿Qué falla en el plan actual?
+    validations:
+      required: true
+  - type: textarea
+    id: propuesta
+    attributes:
+      label: Propuesta
+      description: ¿Qué cambiarías?
+    validations:
+      required: true
+  - type: textarea
+    id: objeciones
+    attributes:
+      label: Alternativas y posibles objeciones

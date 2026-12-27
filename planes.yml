@@ -1,0 +1,14 @@
+# Datos de cada plan que no pertenecen a una asignatura concreta.
+# optatividad: créditos optativos que se cursan en cada curso y semestre.
+vigente:
+  optatividad:
+    - {curso: 2, semestre: 2, creditos: 6}
+    - {curso: 3, semestre: 2, creditos: 12}
+    - {curso: 4, semestre: 1, creditos: 6}
+    - {curso: 4, semestre: 2, creditos: 24}
+propuesto:
+  optatividad:
+    - {curso: 2, semestre: 2, creditos: 6}
+    - {curso: 3, semestre: 2, creditos: 12}
+    - {curso: 4, semestre: 1, creditos: 6}
+    - {curso: 4, semestre: 2, creditos: 24}

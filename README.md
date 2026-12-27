@@ -1,0 +1,20 @@
+# Plan de estudios del Grado en Física (UAM)
+
+Propuesta abierta para mejorar el plan de estudios del Grado en Física de la Universidad Autónoma de Madrid. El objetivo es presentarla al decanato.
+
+> Iniciativa independiente, en fase de borrador. No es un documento oficial de la UAM.
+
+## Por dónde empezar
+
+- [Plan vigente](plan-vigente.md): el plan de 2025, con el temario resumido de cada asignatura.
+- [Plan propuesto](plan-propuesto.md): cómo quedaría con los cambios incorporados.
+- [Comparativa](comparativa.md): solo las diferencias y el balance de créditos.
+- [Cambios](cambios/README.md): la justificación de cada cambio.
+- [Preguntas frecuentes](preguntas-frecuentes.md)
+- [Cómo contribuir](CONTRIBUTING.md)
+
+## Estado
+
+El plan vigente está completo. La propuesta aún no incorpora ningún cambio.
+
+También se puede abrir la carpeta como bóveda de Obsidian.
