@@ -18,3 +18,7 @@ Propuesta abierta para mejorar el plan de estudios del Grado en Física de la Un
 El plan vigente está completo. La propuesta está en construcción: la [comparativa](comparativa.md) recoge lo que cambia.
 
 También se puede abrir la carpeta como bóveda de Obsidian.
+
+## Licencia
+
+El contenido se publica bajo la licencia [CC BY-SA 4.0](LICENSE): se puede reutilizar y adaptar citando la fuente y manteniendo la misma licencia. Al contribuir, aceptas que tu aportación se publique con ella.
