@@ -23,6 +23,16 @@ estado: igual
 - Métodos estocásticos: números aleatorios, Monte Carlo, paseos aleatorios, agregados y fractales.
 - Modelo de Ising: campo medio, algoritmo de Metropolis y transiciones de fase.
 
+## Bibliografía vigente
+
+- M. Newman. Computational Physics. CreateSpace.
+- N. J. Giordano, H. Nakanishi. Computational Physics. Pearson Education.
+- R. H. Landau, M. J. Páez, C. C. Bordeianu. A Survey of Computational Physics: Introductory Computational Science. Princeton University Press.
+- E. Ayars, P. A. Nakroshis. Computational Physics with Python. California State University, libro en línea.
+- L. Vázquez, S. Jiménez, C. Aguirre, P. J. Pascual. Métodos numéricos para la Física y la Ingeniería. McGraw-Hill.
+- C. F. Gerald, P. O. Wheatley. Análisis Numérico con Aplicaciones. Addison-Wesley.
+- R. L. Burden, J. D. Faires. Análisis Numérico. Thomson.
+
 ## Cambios propuestos
 
 Ninguno por ahora.

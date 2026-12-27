@@ -22,6 +22,15 @@ estado: igual
 - Integración y cálculo de primitivas.
 - Series. Teorema de Taylor y aplicaciones.
 
+## Bibliografía vigente
+
+- M. Spivak: “Calculus”. Segunda edición. Editorial Reverté, 1994.
+- B. Demidovich: “Problemas y ejercicios de análisis matemático”. Editorial Paraninfo, 1976.
+- M. Bilbao, F. Castañeda, J.C. Peral: “Problemas de Cálculo”. Pirámide, 1998.
+- R. Bartle, D. Sherbert: “Introducción al análisis matemático de una variable”. Segunda edición. Limusa. Noriega editores, 1999.
+- Larson, R., Hostetler, R.P., EDWARDS, B.H. ‘Cálculo’(6ª ed). Vol. 1 y 2. Ed. McGraw-Hill, 2001.
+- SALAS, S.L. y HILLE, E. ‘Cálculo de una y varias variables’ (4ªed). Volumen 1 y 2. Ed. Reverté. Barcelona, 2002.
+
 ## Cambios propuestos
 
 Ninguno por ahora.

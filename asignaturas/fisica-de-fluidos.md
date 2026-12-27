@@ -22,6 +22,26 @@ estado: igual
 - Flujos muy viscosos: bajo número de Reynolds y flujo alrededor de una esfera.
 - Convección forzada y libre.
 
+## Bibliografía vigente
+
+**Texto básico que se seguirá en el curso**
+
+- D.J. ACHESON, Elementary Fluid Dynamics, Oxford
+
+**Textos complementarios**
+
+- P.K. KUNDU, I.M. COHEN, Fluid Mechanics, Academic Press, 2002
+- D.J. TRITTON, Physical Fluid Dynamics, Van Nostrand, 1977
+- M. C. CASAS y M. ALARCÓN, Meteorología y clima, Edicions UPC
+- M. LEDESMA, Principios de meteorología y climatología, Parainfo
+- F.M. WHITE, Fluid Mechanics, McGraw Hill
+
+**Textos con un enfoque muy teórico**
+
+- L.D. LANDAU, E.M. LIFSHITZ, Fluid Mechanics, Pergamon, 1987
+- G.K. BATCHELOR, An Introduction to Fluid Dynamics, Cambridge, 1967
+- A.R. PATERSON, A First Course in Fluid Dynamics, Cambridge, 1983
+
 ## Cambios propuestos
 
 Ninguno por ahora.

@@ -22,6 +22,14 @@ estado: igual
 - Sistemas no integrables: teoría KAM, resonancias y teorema de Poincaré-Birkhoff.
 - Mecánica celeste: tres cuerpos restringido, mareas, acoplo espín-órbita y ecuaciones planetarias.
 
+## Bibliografía vigente
+
+- Fasano, Marmi, Analytical Mechanics, Oxford University Press (2006)
+- Goldstein, Poole, Safko, Classical Mechanics, Addison Wesley (2001)
+- Jose, Saletan, Classical Dynamics: A Contemporary Approach, Cambridge Univesity Press (1998)
+- Sanz-Serna, Calvo, Numerical Hamiltonian Problems, Chapman and Hall (1994)
+- Celletti, Stability and Chaos in Celestial Mechanics, Springer-Praxis (2010)
+
 ## Cambios propuestos
 
 Ninguno por ahora.

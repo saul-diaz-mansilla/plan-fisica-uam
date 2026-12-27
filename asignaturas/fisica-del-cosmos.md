@@ -19,6 +19,10 @@ estado: igual
 - Modelo cosmológico estándar: métrica de Friedmann-Robertson-Walker, evolución del universo, radiación de fondo, perturbaciones, anisotropías y parámetros cosmológicos.
 - Vida y muerte de las estrellas: nucleosíntesis, evolución estelar, supernovas y objetos compactos.
 
+## Bibliografía vigente
+
+- “Gravitation and Cosmology”, S. Weinberg, Wyley & Sons (1972)
+
 ## Cambios propuestos
 
 Ninguno por ahora.

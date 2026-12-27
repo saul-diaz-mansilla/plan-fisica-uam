@@ -21,6 +21,13 @@ estado: igual
 - Partículas idénticas: fermiones, bosones, principio de exclusión y tabla periódica.
 - Métodos aproximados: perturbaciones estacionarias y dependientes del tiempo, estructura fina, regla de oro de Fermi y método variacional.
 
+## Bibliografía vigente
+
+- C. COHEN-TANNOUDJI, B. DIU y F. LALOË, Quantum Mechanics (vol. 1 y 2), Wiley,1977.
+- F.J. YNDURÁIN , Mecánica Cuántica, 2ª edición, Ed. Ariel Ciencia, 2003.
+- S. WEINBERG, Lectures on Quantum Mechanics, Cambridge U.P. (2013).
+- B.H. BRANSDEN y C.J. JOACHAIN, Quantum Mechanics, Prentice Hall, 2000.
+
 ## Cambios propuestos
 
 Ninguno por ahora.

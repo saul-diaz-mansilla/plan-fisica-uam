@@ -8,9 +8,9 @@ No. Es una iniciativa independiente que se quiere presentar al decanato.
 
 El publicado en el BOE en septiembre de 2025, que se aplica desde el curso 2025/26. Está resumido en [plan vigente](plan-vigente.md).
 
-## ¿De dónde salen los temarios?
+## ¿De dónde salen los temarios y la bibliografía?
 
-De las guías docentes públicas del curso 2025/26. Son resúmenes: ante cualquier duda, manda la guía enlazada en cada nota.
+De las guías docentes públicas del curso 2025/26. El temario está resumido y la bibliografía se copia con mínimos retoques de formato: ante cualquier duda, manda la guía enlazada en cada nota.
 
 ## ¿Tengo que saber usar git para participar?
 

@@ -21,6 +21,15 @@ estado: igual
 - Integración y derivación numérica: Newton-Côtes, Simpson y cuadraturas gaussianas.
 - EDO: métodos de Euler y Runge-Kutta, sistemas y problemas de contorno.
 
+## Bibliografía vigente
+
+- Análisis Numérico con Aplicaciones. C.F. GERALD y P.O. WHEATLEY. Editorial Addison-Wesley.
+- Análisis Numérico. R.L. BURDEN, J. DOUGLAS FAIRES. Editorial International Thomson Editores.
+- Cálculo Numérico. B. CARNAHAN, H.A. LUTHER y J.O. WILKES. Editorial Rueda.
+- Análisis Numérico. Las matemáticas del cálculo científico. D. KINCAID y W. CHENEY. Editorial Addison-Wesley.
+- Elementary Numerical Analysis. KENDALL ATKINSON. John Wiley and Sons.
+- Numerical Recipes: The Art of Scientific Computing. Cambridge Univ. Press. Libro on line.
+
 ## Cambios propuestos
 
 Ninguno por ahora.

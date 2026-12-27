@@ -23,6 +23,18 @@ estado: igual
 - Actividad óptica y efecto magnetoóptico.
 - Termodinámica: gases reales, cinética de gases y conductividad térmica y eléctrica.
 
+## Bibliografía vigente
+
+- Óptica, Heccht y Zajac, Addison Wesley 1986;
+- Termodinámica, H.B Callen, A.C.1981;
+- Física para la ciencia y la tecnología.Tomo2, Tipler/Mosca, Reverte, 2010;
+- Física Cuántica, Eisberg-resnick, Noriega 1999;
+- Enciclopedia McGraw-Hill de Ciencia y Tecnología, McGraw-Hill 1992
+- Leybold-Heraeus. LD Didactic, Physics. DVD. GMBH. Colonia 2011
+- Phywe. Laboratory experiments: Physics. Serie de publicaciones Phywe. 2010
+- Ondas. Berkeley Physics course. Vol.3 Ed. Reverte. 2003
+- Fundamentos de óptica. Jenkins White. 1972
+
 ## Cambios propuestos
 
 Ninguno por ahora.

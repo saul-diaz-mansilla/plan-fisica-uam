@@ -24,6 +24,15 @@ estado: igual
 - Difusión de especies, carga y energía: patrones de Turing, electrolitos y efecto Donnan.
 - Viscoelasticidad: deformación, modelos de Maxwell y Kelvin-Voigt, y aplicaciones con AFM.
 
+## Bibliografía vigente
+
+- Physical Biology of the Cell, Rob Phillips, Jané Kondev, Julie Theriot, Hernan Garcia, Jane Kondev
+- The Physics of Living Systems, Fabrizio Cleri
+- Intermolecular forces, Jacob Israelachvilii
+- Microhydrodynamics, Kim and Karilla
+- Colloidal hydrodynamics, J. Dhont.
+- A Modern Course On Transport Phenomena, Venerus and Ottinger, Cambridge, Univ. Press (2018)
+
 ## Cambios propuestos
 
 Ninguno por ahora.

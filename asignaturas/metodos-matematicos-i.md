@@ -20,6 +20,13 @@ estado: igual
 - Sistemas lineales de EDO, homogéneos y no homogéneos, con coeficientes constantes.
 - Puntos críticos y estabilidad: plano de fase, método de Lyapunov, ciclos límite, caos y atractores extraños.
 
+## Bibliografía vigente
+
+- Ecuaciones diferenciales y problemas con valores en la frontera. W.E. Boyce, R.C. DiPrima, Limusa (1998)
+- Ecuaciones diferenciales elementales. C.H. Edwards, D. Penney, Prentice Hall Hispanoamericana (1994).
+- Ecuaciones diferenciales con aplicaciones y notas históricas. G. Simmons, McGraw-Hill Interamericana (1993).
+- Ecuaciones diferenciales. Teoría, técnica y práctica. G. Simmons, S.G. Krantz, McGraw-Hill Interamericana (2007).
+
 ## Cambios propuestos
 
 Ninguno por ahora.

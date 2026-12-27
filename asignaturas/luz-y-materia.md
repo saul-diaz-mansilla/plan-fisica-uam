@@ -20,6 +20,16 @@ estado: igual
 - Confinamiento cuántico: plasmónica, pozos, hilos y puntos cuánticos, y centros localizados.
 - Aplicaciones: detección de contaminantes, nanomedicina y nanofotónica.
 
+## Bibliografía vigente
+
+**Bibliografía Básica**
+
+- J. García Sole, L.E. Bausá and D. Jaque, "An Introduction to the Optical Spectroscopy of Inorganic Solids", John Wiley & Sons, Ltd (2005)
+
+**Bibliografía Complementaria**
+
+- B. Henderson, G.F. Imbusch, “Optical Spectroscopy of Inorganic Solids”, Clarendon Press, Oxford (1989).
+
 ## Cambios propuestos
 
 Ninguno por ahora.

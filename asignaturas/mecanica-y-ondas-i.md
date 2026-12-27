@@ -22,6 +22,29 @@ estado: igual
 - Sistemas de partículas: dos cuerpos, leyes de Kepler, colisiones, sección eficaz y dispersión de Rutherford.
 - Sólido rígido: tensor de inercia, ángulos y ecuaciones de Euler, trompos.
 
+## Bibliografía vigente
+
+**Textos principales**
+
+- J.R. Taylor, "Classical Mechanics", (University Science Books, 2005).
+- S.T. Thornton, J.B. Marion, “Classical Dynamics of Particles and Systems”, (Brooks Cole, 5th edition, 2003).
+
+**Otros textos de consulta**
+
+- A. Fernández Rañada, “Dinámica Clásica”, (FCE, 2ª edición, 2005).
+- H. Goldstein, C.P. Poole, J.L. Safko, “Classical Mechanics”, (Addison Wesley, 3rd edition, 2001).
+- L.N. Hand, J.D. Finch, "Analytical Mechanics", (Cambridge University Press, 8th printing, 2008).
+- T.W.B. Kibble, F.H. Berkshire, “Classical Mechanics”, (World Scientific Publishing Company, 5th edition, 2004).
+- L.D. Landau, E.M. Lifshitz, “Mecánica (Curso de Física Teórica Vol. 1)”, (Editorial Reverté, 2ª edición, 1994).
+- N.M.J. Woodhouse, “Introduction to Analytical Dynamics”, (Springer, 2nd edition, 2009).
+
+**Textos de problemas**
+
+- O. Ecenarro, “Problemas de Mecánica Resueltos y Comentados”, (Servicio Editorial Universidad del País Vasco, 1ª edición, 1999).
+- D. Morin, “Introduction to Classical Mechanics: With Problems and Solutions”, (Cambridge University Press, 1st edition, 2008).
+- V.M. Pérez García, L. Vázquez Martínez, A. Fernández-Rañada, “100 problemas de mecánica”, (Alianza Editorial, 1ª edición, 1997).
+- D.A. Wells, “Theory and Problems of Lagrangian Dynamics”, (McGraw-Hill, 1st edition, 1967).
+
 ## Cambios propuestos
 
 Ninguno por ahora.
