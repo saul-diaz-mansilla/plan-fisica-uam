@@ -6,7 +6,6 @@ caracter: OB
 cursos: [4]
 semestre: 1
 materia: "Física Nuclear y de Partículas Elementales"
-estado: igual
 ---
 
 # Física Nuclear y de Partículas Elementales

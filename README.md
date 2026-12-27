@@ -7,14 +7,14 @@ Propuesta abierta para mejorar el plan de estudios del Grado en Física de la Un
 ## Por dónde empezar
 
 - [Plan vigente](plan-vigente.md): el plan de 2025, con el temario resumido de cada asignatura.
-- [Plan propuesto](plan-propuesto.md): cómo quedaría con los cambios incorporados.
+- [Plan propuesto](plan-propuesto.md): cómo quedaría con todas las propuestas a la vez.
 - [Comparativa](comparativa.md): solo las diferencias y el balance de créditos.
-- [Cambios](cambios/README.md): la justificación de cada cambio.
+- [Propuestas](propuestas/README.md): fichas independientes que se pueden votar y presentar por separado.
 - [Preguntas frecuentes](preguntas-frecuentes.md)
 - [Cómo contribuir](CONTRIBUTING.md)
 
 ## Estado
 
-El plan vigente está completo. La propuesta está en construcción: la [comparativa](comparativa.md) recoge los cambios incorporados.
+El plan vigente está completo. La propuesta está en construcción: la [comparativa](comparativa.md) recoge lo que cambia.
 
 También se puede abrir la carpeta como bóveda de Obsidian.

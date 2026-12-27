@@ -6,7 +6,6 @@ caracter: FB
 cursos: [1]
 semestre: 1
 materia: "Análisis y Álgebra"
-estado: igual
 ---
 
 # Análisis I

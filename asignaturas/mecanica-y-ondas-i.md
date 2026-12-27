@@ -6,7 +6,6 @@ caracter: OB
 cursos: [2]
 semestre: 1
 materia: "Mecánica Clásica"
-estado: igual
 ---
 
 # Mecánica y Ondas I

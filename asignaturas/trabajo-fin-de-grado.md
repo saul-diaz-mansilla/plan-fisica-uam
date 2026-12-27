@@ -6,7 +6,6 @@ caracter: TFG
 cursos: [4]
 semestre: anual
 materia: "Trabajo Fin de Grado"
-estado: igual
 ---
 
 # Trabajo Fin de Grado

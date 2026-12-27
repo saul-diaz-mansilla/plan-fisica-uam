@@ -2,7 +2,7 @@
 
 > Borrador en construcción. No es un documento oficial de la UAM.
 
-Parte del [plan vigente](plan-vigente.md) e incorpora los cambios descritos en [cambios/](cambios/README.md). Para ver solo las diferencias, consulta la [comparativa](comparativa.md).
+Parte del [plan vigente](plan-vigente.md) e aplica a la vez todas las [propuestas](propuestas/README.md) activas. Cada una se puede aprobar también por separado. Para ver solo las diferencias, consulta la [comparativa](comparativa.md).
 
 <!-- generado:inicio -->
 

@@ -6,7 +6,6 @@ caracter: OP
 cursos: [4]
 semestre: anual
 materia: "Prácticas Externas"
-estado: igual
 ---
 
 # Prácticas Externas

@@ -6,7 +6,6 @@ caracter: OP
 cursos: [2, 3, 4]
 semestre: 2
 materia: "Física de Fluidos y Aplicaciones"
-estado: igual
 ---
 
 # Física de Fluidos

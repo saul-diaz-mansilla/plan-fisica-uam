@@ -16,6 +16,14 @@ De las guías docentes públicas del curso 2025/26. Son resúmenes: ante cualqui
 
 No. Basta con una cuenta de GitHub para abrir una *issue*. Está explicado en [cómo contribuir](CONTRIBUTING.md).
 
-## ¿Por qué cada cambio tiene su propia ficha?
+## ¿Hay que aprobar el plan propuesto entero?
 
-Para poder debatir, aceptar o rechazar cada uno por separado.
+No. Cada propuesta es independiente y se puede llevar al decanato por separado. El plan propuesto sirve para ver el conjunto.
+
+## ¿Cómo se vota?
+
+Cada propuesta enlaza a su votación en GitHub: reacciona al primer mensaje con 👍 o 👎. Hace falta una cuenta de GitHub.
+
+## ¿Qué valor tienen los votos?
+
+Son orientativos. GitHub no permite comprobar quién estudia o trabaja en la facultad.

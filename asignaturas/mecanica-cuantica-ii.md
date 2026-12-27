@@ -6,7 +6,6 @@ caracter: OB
 cursos: [3]
 semestre: 2
 materia: "Física Cuántica"
-estado: igual
 ---
 
 # Mecánica Cuántica II

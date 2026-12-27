@@ -6,7 +6,6 @@ caracter: OP
 cursos: [4]
 semestre: 2
 materia: "Biofísica"
-estado: igual
 ---
 
 # Física de la Materia Viva

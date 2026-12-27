@@ -6,7 +6,6 @@ caracter: OP
 cursos: [4]
 semestre: 2
 materia: "Física de la Materia Condensada Avanzada"
-estado: igual
 ---
 
 # Física de los Dispositivos Semiconductores

@@ -6,9 +6,6 @@ caracter: FB
 cursos: [1]
 semestre: 1
 materia: "Física"
-estado: modificada
-propuesta_semestre: 2
-cambio: cambios/intercambiar-quimica-y-ffii.md
 ---
 
 # Fundamentos de Física II
@@ -28,4 +25,4 @@ cambio: cambios/intercambiar-quimica-y-ffii.md
 
 ## Cambios propuestos
 
-- Pasa del primer al segundo semestre: [ficha](../cambios/intercambiar-quimica-y-ffii.md).
+- [Intercambiar de semestre Química y Fundamentos de Física II](../propuestas/intercambiar-quimica-y-ffii.md) (en debate)

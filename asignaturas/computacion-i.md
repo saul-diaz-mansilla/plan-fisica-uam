@@ -6,7 +6,6 @@ caracter: FB
 cursos: [1]
 semestre: anual
 materia: "Computación Básica"
-estado: igual
 ---
 
 # Computación I

@@ -6,7 +6,6 @@ caracter: OP
 cursos: [4]
 semestre: 1
 materia: "Experimentación e Instrumentación Avanzada"
-estado: igual
 ---
 
 # Técnicas Experimentales Avanzadas
