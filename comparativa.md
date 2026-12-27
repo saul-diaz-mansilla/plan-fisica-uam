@@ -6,7 +6,10 @@ Diferencias entre el [plan vigente](plan-vigente.md) y el [plan propuesto](plan-
 
 ## Cambios por asignatura
 
-Todavía no se ha incorporado ningún cambio: el plan propuesto coincide con el vigente.
+| Asignatura | Estado | Vigente | Propuesto | Motivo |
+| --- | --- | --- | --- | --- |
+| [Fundamentos de Física II](asignaturas/fundamentos-de-fisica-ii.md) | modificada | 6 ECTS, FB, 1.º, sem. 1 | 6 ECTS, FB, 1.º, sem. 2 | [Ficha](cambios/intercambiar-quimica-y-ffii.md) |
+| [Fundamentos de Química](asignaturas/fundamentos-de-quimica.md) | modificada | 6 ECTS, FB, 1.º, sem. 2 | 6 ECTS, FB, 1.º, sem. 1 | [Ficha](cambios/intercambiar-quimica-y-ffii.md) |
 
 ## Balance de créditos
 

@@ -1,0 +1,44 @@
+# Intercambiar de semestre Química y Fundamentos de Física II
+
+**Estado:** incorporado
+
+## Problema
+
+[Fundamentos de Física II](../asignaturas/fundamentos-de-fisica-ii.md) (FFII) se cursa en el primer semestre, a la vez que [Análisis I](../asignaturas/analisis-i.md). Sin embargo, su temario usa flujos de campos, la ley de Gauss, la ley de Ampère y ecuaciones de ondas. Las herramientas necesarias (derivadas parciales, integrales de varias variables y sobre curvas, y teoremas de Stokes y Gauss) se ven en [Análisis II](../asignaturas/analisis-ii.md), en el segundo semestre.
+
+## Propuesta
+
+| Asignatura | Vigente | Propuesto |
+| --- | --- | --- |
+| Fundamentos de Física II | Semestre 1 | Semestre 2 |
+| [Fundamentos de Química](../asignaturas/fundamentos-de-quimica.md) | Semestre 2 | Semestre 1 |
+
+No cambian los créditos, el carácter ni el temario.
+
+Ventajas:
+
+- FFII coincide con Análisis II, y ambas asignaturas pueden coordinarse.
+- FFII queda justo antes de [Electromagnetismo I](../asignaturas/electromagnetismo-i.md), en el primer semestre de segundo.
+- La guía de Química solo recomienda conocimientos de secundaria y bachillerato, así que puede cursarse en el primer semestre.
+
+## Asignaturas afectadas
+
+- **Análisis II:** convendría coordinar su calendario con el de FFII.
+- **[Fundamentos de Física III](../asignaturas/fundamentos-de-fisica-iii.md) (FFIII):** su guía recomienda conocer FFI y FFII, pero pasaría a cursarse a la vez que FFII.
+- **[Técnicas Experimentales I](../asignaturas/tecnicas-experimentales-i.md):** es anual e incluye prácticas de electricidad, magnetismo y óptica, que convendría dejar para el segundo semestre.
+- **[Computación I](../asignaturas/computacion-i.md):** es anual y usa potenciales de cargas y circuitos como ejemplos.
+
+## Alternativas
+
+- **No cambiar nada** y reforzar las herramientas matemáticas dentro de FFII.
+- **Reforma más amplia:** quitar Química, subir FFI y FFII a 9 ECTS y hacer Computación I cuatrimestral. Se descarta por ahora porque se quiere mantener Química.
+
+## Objeciones y respuestas
+
+- **FFIII pierde a FFII como base previa.** Es la objeción principal. FFIII empieza por la relatividad, que se apoya sobre todo en mecánica, pero la física cuántica y atómica usa conceptos de electromagnetismo. Habría que coordinar el orden de los temas de ambas.
+- **Análisis II ve los teoremas integrales en su último bloque**, mientras que FFII usa la ley de Gauss en el primer tema. El desfase se reduce, pero no desaparece sin coordinación.
+- **El primer semestre queda con menos física.** Se mantiene FFI, además de la parte de Técnicas Experimentales I.
+
+## Impacto en créditos
+
+Ninguno. Cada semestre conserva el mismo número de créditos, porque ambas asignaturas son de 6 ECTS y de formación básica.

@@ -25,11 +25,11 @@ Parte del [plan vigente](plan-vigente.md) e incorpora los cambios descritos en [
 | [Álgebra I](asignaturas/algebra-i.md) | 6 | FB | 1 |
 | [Análisis I](asignaturas/analisis-i.md) | 6 | FB | 1 |
 | [Fundamentos de Física I](asignaturas/fundamentos-de-fisica-i.md) | 6 | FB | 1 |
-| [Fundamentos de Física II](asignaturas/fundamentos-de-fisica-ii.md) | 6 | FB | 1 |
+| [Fundamentos de Química](asignaturas/fundamentos-de-quimica.md) | 6 | FB | 1 |
 | [Álgebra II](asignaturas/algebra-ii.md) | 6 | FB | 2 |
 | [Análisis II](asignaturas/analisis-ii.md) | 6 | FB | 2 |
+| [Fundamentos de Física II](asignaturas/fundamentos-de-fisica-ii.md) | 6 | FB | 2 |
 | [Fundamentos de Física III](asignaturas/fundamentos-de-fisica-iii.md) | 6 | FB | 2 |
-| [Fundamentos de Química](asignaturas/fundamentos-de-quimica.md) | 6 | FB | 2 |
 
 ## Segundo curso
 

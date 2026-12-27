@@ -15,6 +15,6 @@ Propuesta abierta para mejorar el plan de estudios del Grado en Física de la Un
 
 ## Estado
 
-El plan vigente está completo. La propuesta aún no incorpora ningún cambio.
+El plan vigente está completo. La propuesta está en construcción: la [comparativa](comparativa.md) recoge los cambios incorporados.
 
 También se puede abrir la carpeta como bóveda de Obsidian.
