@@ -24,6 +24,19 @@ materia: "Termodinámica y Física Estadística"
 - Sistemas abiertos.
 - Estabilidad y transiciones de fase, incluidos sistemas superconductores y magnéticos.
 
+## Bibliografía vigente
+
+**Bibliografía básica**
+
+- M. W. Zemansky, R. H. Dittman: “Calor y Termodinámica” (6ª ed.), McGraw-Hill, 1984; “Heat and Thermodynamics” (7th ed.), McGraw-Hill, 1997.
+- H. B. Callen: “Termodinámica”, Editorial AC, 1981; “Thermodynamics and an introduction to thermostatistics”, Wiley (2nd ed.), 1985.
+
+**Bibliografía adicional recomendada**
+
+- J. Aguilar Peris: “Curso de Termodinámica” (3ª ed.), Editorial Alhambra, 1989;
+- D. Kondepodi, I. Prigogine: “Modern thermodynamics. From heat engines to dissipative structures”, Wiley, 1998.
+- J. Pellicer, J. A. Manzanares: “100 Problemas de Termodinámica”, Alianza Editorial, 1996.
+
 ## Cambios propuestos
 
 Ninguno por ahora.

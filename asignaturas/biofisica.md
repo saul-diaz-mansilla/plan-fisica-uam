@@ -19,6 +19,16 @@ materia: "Biofísica"
 - Neurobiología: señalización neuronal, modelo de Hodgkin y Huxley, códigos y redes neuronales, plasticidad y memoria.
 - Instrumentación y métodos: cromatografía, electroforesis, espectroscopía, isótopos, radiaciones ionizantes y microscopía.
 
+## Bibliografía vigente
+
+**Textos recomendados**
+
+- P. Nelson, “Biological Physics”, WH Freeman and Company.
+- R. Phillips, J. Kondev,J. Theriot ‘Physical Biology of the Cell’. Garland Science 2012.
+- U. Alon, “An introduction to systems biology”. Chapman and Hall CRC, 2007.
+- Bear, Connors y Paradiso. “Neuroscience. Exploring the Brain”. Williams and Wilkins, 1996
+- B. Nolting. “Methods in Modern Biophysics”. Springer. 2009.
+
 ## Cambios propuestos
 
 Ninguno por ahora.

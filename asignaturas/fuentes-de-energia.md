@@ -21,6 +21,12 @@ materia: "Fuentes de energía"
 - Hidrógeno, pilas de combustible y biocombustibles.
 - Almacenamiento de energía.
 
+## Bibliografía vigente
+
+- B. Viswanathan (coord.). An Introduction to Energy Sources. Indian Institute of Technology, Madras, 2006. http://www.nccr.iitm.ac.in/ebook%20final.pdf
+- D. J. C. MacKay. Sustainable Energy – without the hot air. 2009. Descarga libre en www.withouthotair.com
+- G. Boyle. Renewable Energy: Power for a Sustainable Future. Oxford University Press, 2012.
+
 ## Cambios propuestos
 
 Ninguno por ahora.

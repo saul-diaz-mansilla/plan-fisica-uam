@@ -21,6 +21,10 @@ materia: "Computación Avanzada"
 - Arquitecturas avanzadas y su aplicación en física.
 - Ética y responsabilidad en IA.
 
+## Bibliografía vigente
+
+- “Deep Learning: Foundations and Concepts,” Christopher M. Bishop and Hugh Bishop, Springer (2023).
+
 ## Cambios propuestos
 
 Ninguno por ahora.

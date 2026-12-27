@@ -20,6 +20,12 @@ materia: "Métodos Matemáticos de la Física"
 - Funciones especiales: Bessel y Legendre.
 - Transformada de Fourier y su aplicación a ecuaciones diferenciales.
 
+## Bibliografía vigente
+
+**Libros de Texto**
+
+- A. Levanyuk , A. Cano, Métodos Matemáticos de la Física. Método de Fourier. (Ediciones UAM), 2006
+
 ## Cambios propuestos
 
 Ninguno por ahora.

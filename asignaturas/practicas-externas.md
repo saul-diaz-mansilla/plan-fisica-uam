@@ -19,6 +19,10 @@ materia: "Prácticas Externas"
 - Desarrollo de las prácticas en la entidad, con seguimiento periódico.
 - Elaboración del informe final.
 
+## Bibliografía vigente
+
+A definir, en función de las prácticas y trabajos de investigación a desarrollar por los tutores profesionales y académicos.
+
 ## Cambios propuestos
 
 Ninguno por ahora.

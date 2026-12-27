@@ -20,6 +20,18 @@ materia: "Física"
 - Física nuclear y de partículas: núcleos, radiactividad, fisión y fusión, modelo estándar y aceleradores.
 - Astrofísica y cosmología: sistema solar, estrellas, galaxias, expansión del universo, radiación de fondo y big bang.
 
+## Bibliografía vigente
+
+- "Física Moderna: Relatividad, mecánica cuántica, estructura de la materia, astrofísica y cosmología", Juan Carlos Cuevas (2022).
+- "Problemas Resueltos de Física Moderna", Juan Carlos Cuevas (2022).
+- "Modern Physics" (6th edition), P.A. Tipler and R.A. Llewellyn (W.H. Freeman and Company, 2012).
+- "Modern Physics" (3rd edition), R.A. Serway, C.J. Moses and C.A. Moyer (Thomson/Brook Cole, 2005).
+- "Física para la Ciencia y la Tecnología: Física Moderna" (6ª edición), P.A. Tipler y G. Mosca (Reverté, 2010).
+- "Relatividad Especial", A.P. French (Editorial Reverté).
+- "Relativity: Special, General and Cosmological" (2nd edition), W. Rindler (Oxford University Press, 2006).
+- "The Feynman Lectures on Physics", R.P. Feynman, R.B. Leighton and M. Sands (Basic Books, 2011).
+- "Essential Quantum Physics" (2nd Edition), P.V. Landshoff, A. Metherell and W. G. Rees (Cambridge University Press, 1998).
+
 ## Cambios propuestos
 
 Ninguno por ahora.

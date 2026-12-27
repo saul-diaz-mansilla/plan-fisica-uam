@@ -23,6 +23,17 @@ materia: "Física de la Materia Condensada Avanzada"
 - Cerámicas, vidrios, polímeros y materiales compuestos.
 - Degradación y fallo: corrosión, daños mecánicos y por radiación.
 
+## Bibliografía vigente
+
+- Introduction à la science des matériaux. J.P. Mercier, G. Zambelli, W. Kurz. Presses polytechniques et universitaires Romandes. 1999
+- Introducción a la ciencia de materiales para ingenieros. 7ª Edición. J.F. Schakelford y A. Güemes. Prentice Hall Iberia. Madrid 2010
+- Materials science and engineering an introduction. William D Callister. John Wiley & Sons, 1997, 2000, 2003.
+- Ciencia e Ingeniería de Materiales. D.R. Askeland. International Thomson Editores. 1998
+- Ciencia e Ingeniería de los Materiales. J. M. Montes, F. G. Cuevas, J. Cintas. Ed. Paraninfo. 2014
+- Phase transformations in metals and alloys. D. A. Porter, Chapman & Hall. 1993
+- Fundamentos de la ciencia e ingeniería de materiales. W. Smith. McGraw-Hill. 1998
+- Physical Metallurgy. R.W. Cahn, P. Haasen. Elsevier Science. 1996
+
 ## Cambios propuestos
 
 Ninguno por ahora.

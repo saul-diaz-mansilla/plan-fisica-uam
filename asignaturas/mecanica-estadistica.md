@@ -21,6 +21,14 @@ materia: "Termodinámica y Física Estadística"
 - Simulación: Monte Carlo y dinámica molecular.
 - Fenómenos críticos: leyes de escala y grupo de renormalización.
 
+## Bibliografía vigente
+
+**Textos básicos de consulta para seguir el curso**
+
+- Equilibrium Statistical Physics, Plischke y Bergesen (World Scientific)
+- Statistical Mechanics, Huang (Wiley)
+- Notas del profesor
+
 ## Cambios propuestos
 
 Ninguno por ahora.

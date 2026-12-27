@@ -20,6 +20,18 @@ materia: "Experimentación e Instrumentación Avanzada"
 - Amplificación, filtrado y acondicionamiento de señales.
 - Adquisición, conversión y procesado de datos.
 
+## Bibliografía vigente
+
+**Bibliografía fundamental**
+
+- Miguel A. Pérez García y otros. “Instrumentación Electrónica” Paraninfo, 2004.
+
+**Bibliografía complementaria**
+
+- A.S. Morris. “Measurement and instrumentation”. 3rd ed. , Oxford [England] Boston :Butterworth-Heinemann, 2001.
+- P. Pinto y otros. “Problemas Resueltos de Instrumentación Electrónica.” Universidad de Sevilla, Servicio de Publicaciones, 2006.
+- R. Pallás. "Sensores y acondicionadores de señal." Marcombo, 1988.
+
 ## Cambios propuestos
 
 Ninguno por ahora.

@@ -27,6 +27,13 @@ materia: "Física Nuclear y de Partículas Elementales"
 - Interacción débil: ángulo de Cabibbo, unificación electrodébil y violación de la paridad.
 - Sistemas compuestos: quarkonia, mesones y bariones.
 
+## Bibliografía vigente
+
+- B. Povh, K. Rith, C. Scholz, F. Zetsche. Particles and Nuclei (4ª ed.). Springer-Verlag, 2004.
+- B. R. Martin. Nuclear and Particle Physics (2ª ed.). John Wiley and Sons, 2009.
+- D. H. Perkins. Introduction to High Energy Physics (4ª ed.). Cambridge University Press, 2000.
+- K. S. Krane. Introductory Nuclear Physics. John Wiley and Sons, 1988.
+
 ## Cambios propuestos
 
 Ninguno por ahora.
